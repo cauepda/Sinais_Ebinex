@@ -1,0 +1,7 @@
+.env
+loader.py
+dataAtualization.py
+informer.py
+dataPreProcessing.py
+/data_pre_loaded
+/data
